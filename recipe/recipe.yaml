@@ -24,7 +24,7 @@ requirements:
     - setuptools
   run:
     - python >=${{ python_min }}
-    - google-cloud-core >=1.4.4,<3.0.0
+    - google-cloud-core >=2.9.0,<3.0.0
 
 tests:
   - python:
