@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: google-cloud-runtimeconfig
-  version: "0.37.3"
+  version: "0.37.4"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 1cb4920bc1267a5da08a37c0f04eabbb97b56ef6f6070b0730735c11c2b05c72
+  sha256: 973c9ad4855e0f2263c90d8def55647c5c1631d7840e54dd422562d8e374ef58
 
 build:
   number: 0
